@@ -7,9 +7,6 @@
 
 \documentclass[11pt,a4paper]{article}
 
-% SciPost base package
-\usepackage{scipost}
-
 % Additional packages
 \usepackage{amsmath,amssymb,graphicx,bm}
 \usepackage{hyperref}
@@ -17,9 +14,21 @@
 \usepackage{booktabs}
 \usepackage{array}
 \usepackage{float}
+\usepackage[square,numbers]{natbib}
 
 % Enable line numbers (required by SciPost)
 \linenumbers
+
+% Page formatting
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+
+% SciPost-style formatting
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries}{\thesection.}{1em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection.}{1em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries}{\thesubsubsection.}{1em}{}
 
 % =========================================================================
 % Title and Authors
@@ -27,9 +36,8 @@
 
 \title{Universal nonlinear scaling law for perturbed renormalization group flows}
 
-\author[1]{Fabian Leo Naressi\thanks{Corresponding author: fabianleo.naressi@esa-bic.eu}}
-
-\affiliation[1]{ESA BIC Partner, Start-up Incubation Centre, European Space Agency}
+\author{Fabian Leo Naressi\thanks{Corresponding author: fabianleo.naressi@esa-bic.eu}}
+\institute{ESA BIC Partner, Start-up Incubation Centre, European Space Agency}
 
 % =========================================================================
 % Abstract
@@ -307,7 +315,7 @@ The author declares no conflicts of interest.
 % Bibliography
 % =========================================================================
 
-\bibliographystyle{scipost}
+\bibliographystyle{plainnat}
 \bibliography{references}
 
 \end{document}

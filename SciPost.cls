@@ -94,12 +94,11 @@
 % Equation numbering
 \numberwithin{equation}{section}
 
-% Bibliography style stub
-\newcommand{\bibliographystyle}[1]{}
-\newcommand{\bibliography}[1]{%
-  \begin{thebibliography}{99}
-  \bibitem{example} Example reference
-  \end{thebibliography}
-}
+% Bibliography setup
+\RequirePackage[square,numbers]{natbib}
+
+% Remove stub commands - will use standard natbib
+\providecommand{\bibliographystyle}[1]{}
+\providecommand{\bibliography}[1]{}
 
 % End of class file
