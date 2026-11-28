@@ -1,0 +1,35 @@
+{
+  "scaling_analysis": {
+    "fitted_exponent_p": 1.9996172189115144,
+    "theoretical_exponent": 2.0,
+    "deviation_from_theory": 0.0003827810884855509,
+    "is_quadratic_scaling": true,
+    "amplitude_constant_C": 0.15388101402006876
+  },
+  "kernel_analysis": {
+    "K2_mean": 0.15422189047619048,
+    "K2_std": 0.00017408018834086782,
+    "K2_values": [
+      0.1543259,
+      0.15432800000000002,
+      0.15432400000000002,
+      0.15431333333333333,
+      0.15427619999999997,
+      0.15417100000000003,
+      0.15381479999999997
+    ],
+    "K2_relative_std": 0.11287644562218824
+  },
+  "data_summary": {
+    "epsilon_range": [
+      0.0001,
+      0.1
+    ],
+    "I_range": [
+      1.543259e-09,
+      0.001538148
+    ],
+    "n_data_points": 7
+  },
+  "conclusion": "\nSCALING LAW VERIFICATION RESULTS\n=================================\n\nFitted scaling exponent: p = 1.999617\nTheoretical prediction: p = 2.000000\nDeviation from theory: 0.000383 (0.0383%)\n\nEvidence strength: EXCELLENT\n\nUniversal kernel K\u2082 = 0.154222 \u00b1 0.000174\nRelative uncertainty: 0.1129%\n\nConclusion: The numerical data SUPPORTS \nthe universal quadratic scaling law I_nonadd \u221d \u03b5\u00b2 in the perturbative regime.\n"
+}

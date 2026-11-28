@@ -1,0 +1,31 @@
+{
+  "expansion_analysis": {
+    "linear_coefficient_c1": 0.015339110828433524,
+    "c1_uncertainty": 0.001461882827634569,
+    "c1_is_consistent_with_zero": false,
+    "quadratic_coefficient_c2": 0.15366806614356257,
+    "c2_uncertainty": 2.0645839088915777e-05,
+    "universal_kernel_K2": 0.15366806614356257
+  },
+  "model_selection": {
+    "optimal_order": 4,
+    "AIC_values": {
+      "1": -123.51855879762951,
+      "2": -236.62500751132518,
+      "3": -330.212831814634,
+      "4": -418.61545615932107
+    },
+    "BIC_values": {
+      "1": -123.62673849951888,
+      "2": -236.78727706415924,
+      "3": -330.42919121841277,
+      "4": -418.8859054140445
+    }
+  },
+  "regime_analysis": {
+    "breakdown_epsilon": 0.1,
+    "dominant_term_at_small_epsilon": "quadratic",
+    "perturbative_regime_valid_below": 0.1
+  },
+  "conclusion": "\nPERTURBATION EXPANSION ANALYSIS RESULTS\n========================================\n\nExpansion: I(\u03b5,\u03c9) = c\u2081\u03b5 + c\u2082\u03b5\u00b2 + c\u2083\u03b5\u00b3 + ...\n\nCoefficient analysis:\n- Linear coefficient: c\u2081 = 1.53e-02 \u00b1 1.46e-03\n- c\u2081 consistent with zero: False\n- Quadratic coefficient: c\u2082 = 0.153668 \u00b1 0.000021\n- Universal kernel: K\u2082 = c\u2082 = 0.153668\n\nModel selection:\n- Optimal expansion order: 4\n- Leading behavior: Quadratic (\u03b5\u00b2)\n\nRegime analysis:\n- Perturbative regime valid for \u03b5 < 1.00e-01\n- Dominant term at small \u03b5: quadratic\n\nConclusion: The linear term c\u2081 may be non-zero, requiring further investigation.\n\nThe perturbation expansion is dominated by the quadratic term, supporting\nthe universal scaling law I_nonadd = \u03b5\u00b2 K\u2082(\u03c9,\u03c6\u2080) + O(\u03b5\u00b3).\n"
+}

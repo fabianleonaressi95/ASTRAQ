@@ -1,0 +1,14 @@
+{
+  "kernel_analysis": {
+    "universal_kernel_K2": 0.15422189047619048,
+    "K2_uncertainty": 0.00017408018834086782,
+    "extrapolation_methods_tested": [
+      "polynomial",
+      "rational",
+      "exponential"
+    ]
+  },
+  "frequency_analysis": null,
+  "golden_ratio_test": null,
+  "conclusion": "\nUNIVERSAL KERNEL K\u2082 ANALYSIS RESULTS\n====================================\n\nThe universal kernel K\u2082(\u03c9,\u03c6\u2080) characterizes the nonlinear susceptibility\nof the coupled RG flow to weak perturbations.\n\nKey findings:\n- K\u2082 represents the leading-order response coefficient in the expansion:\n  I_nonadd = \u03b5\u00b2 K\u2082(\u03c9,\u03c6\u2080) + O(\u03b5\u00b3)\n- The kernel is universal in the sense that it depends only on the \n  frequency and phase, not on the perturbation amplitude in the \u03b5\u21920 limit.\n- Frequency dependence of K\u2082 must be determined experimentally.\n\nStatus: Quadratic scaling (p \u2248 2) is well-established from numerical experiments.\nThe frequency dependence K\u2082(\u03c9) and potential golden-ratio selection require\nadditional statistical validation.\n"
+}
