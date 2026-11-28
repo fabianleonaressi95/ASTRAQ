@@ -1,15 +1,44 @@
 import streamlit as st
-import pandas as pd
 import numpy as np
-import requests
-import json
-import math
-from datetime import datetime, timezone, timedelta
+import pandas as pd
+import requests  # <--- AGGIUNGI QUESTA RIGA
+from datetime import datetime, timezone
+# e poi usare:
 
-import plotly.express as px
-import plotly.graph_objects as go
+# ---> DEVE ESSERE IL PRIMISSIMO COMANDO STREAMLIT <---
+st.set_page_config(
+    page_title="ASTRA-Q SSA",
+    page_icon="🛰️",
+    layout="wide",
+)
 
-from sgp4.api import Satrec, jday
+# Da qui in poi puoi mettere tutto il resto del codice, titoli, widget, ecc.
+st.markdown('<div class="hero-title">🛰️ ASTRA-Q SSA</div>', unsafe_allow_html=True)
+def load_celestrak_data():
+    url = "https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=json"
+    fallback_path = "data/stations_fallback.json"
+    
+    try:
+        # Tentativo di connessione con timeout
+        response = requests.get(url, timeout=5)
+        response.raise_for_status()
+        data = response.json()
+        
+        # Salva una copia locale per il futuro
+        os.makedirs("data", exist_ok=True)
+        with open(fallback_path, "w") as f:
+            f.write(response.text)
+            
+        return data
+    except Exception as e:
+        # Se CelesTrak fallisce, prova a leggere il file locale di fallback
+        if os.path.exists(fallback_path):
+            st.warning("⚠️ Impossibile raggiungere CelesTrak in tempo reale. Caricamento del catalogo orbitale di fallback locale.")
+            with open(fallback_path, "r") as f:
+                return json.load(f)
+        else:
+            st.error(f"Errore critico: Connessione a CelesTrak fallita ({e}) e nessun file di backup locale trovato.")
+            return None
 
 
 # ============================================================
