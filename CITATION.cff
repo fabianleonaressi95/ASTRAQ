@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ASTRAQ — Universal Nonlinear Scaling Law analysis framework"
+authors:
+  - family-names: Naressi
+    given-names: Fabian Leo
+type: software
+repository-code: https://github.com/fabianleonaressi95/ASTRAQ
+license: MIT
+version: 0.1.0
